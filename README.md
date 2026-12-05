@@ -49,7 +49,7 @@ Web <a href="https://martin.gabrhelovi.cz" target="blank"> martin.gabrhelovi.cz<
 <a href="https://twitter.com/gabrhelmartin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="gabrhelmartin" height="30" width="40" /></a>
 <a href="https://discord.gg/Chuck3CZ" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Chuck3CZ" height="30" width="40" /></a>
 </p> <p> <a href="https://twitter.com/gabrhelmartin" target="blank"><img src="https://img.shields.io/twitter/follow/gabrhelmartin?logo=twitter&style=for-the-badge" alt="gabrhelmartin" /></a> </p>
-<h4 align="left">GPG: 783497196D522299F46250EB42BB2BDBC8DCA47E</h4>
+<h4 align="left">GPG: 7834 9719 6D52 2299 F462 50EB 42BB 2BDB C8DC A47E</h4>
 
 <h4 align="left">npub: npub189v2j2r4q68v5vcua8pqzskvefaue25fy7caa0repjwu2mkpxucqsa9dr5</h4>
 
