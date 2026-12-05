@@ -29,6 +29,7 @@ Web <a href="https://martin.gabrhelovi.cz" target="blank"> martin.gabrhelovi.cz<
 
 
 <br>
+
 ## 🚀 Projects
 
 ### 🎮 PC games in the browser (x86 → C → WebAssembly + WebGPU)
