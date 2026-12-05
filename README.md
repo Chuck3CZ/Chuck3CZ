@@ -1,33 +1,51 @@
 <h1 align="center">Hi 👋, I am Martin "Chuck3CZ" Gabrhel</h1>
-<h3 align="center">Tech guy from Czech Republic 🇨🇿 </h3>
-<h4 align="center">Security, Bitcoin Nodes, IoT, testing, translations  </h4>
+<h3 align="center">Tech guy from Czech Republic 🇨🇿</h3>
+<h4 align="center">Home Assistant, ESP32 & IoT, reverse engineering, retro games in the browser, Bitcoin, translations</h4>
 
-<table align="center">
-  <tr>
-    <th>Code 💻</th>
-    <th>Translation 🇨🇿</th>
-  </tr>
-  <tr>
-    <td align="center">🔄<a href="https://github.com/Chuck3CZ/ESP8266-Bitcoin-OLED-Ticker">Mini BTC Ticker</a></td>
-    <td align="center">✅LN wallet <a href="https://github.com/ACINQ/phoenix/tree/master/phoenix-ios/phoenix-ios/cs.lproj">Phoenix</a></td>
-   
-  
-  </tr>
-  
-  <tr>
-    <td align="center">🔄<a href="https://github.com/Chuck3CZ/Bitcoin_martix_scroller">Matrix BTC Ticker</a></td>
-    <td align="center">✅<a href="https://mempool.space/cs">Mempool.space</a></td>
-  </tr>
-  <tr>
-    <td align="center">👨‍💻<a href="https://github.com/Chuck3CZ/21B.cz">@21B.cz</a></td>
-    <td align="center">✅<a href="https://github.com/damus-io/damus">Damus</a>  💜</td>
-  </tr>
-  <tr>
-     <td align="center">👨‍💻<a href="https://github.com/3CZPlay/LNBitcoin.cz">@LNBitcoin.cz</a></td>
-     <td align="center">👨‍💻<a href="https://github.com/Chuck3CZ/ProjectZomboidTranslations">Project Zomboid</a></td> 
-    
-  </tr>
-</table>
+## 🚀 Projects
+
+### 🎮 PC games in the browser (x86 → C → WebAssembly + WebGPU)
+| Project | |
+|---|---|
+| [wc3-web](https://github.com/Chuck3CZ/wc3-web) | Warcraft III: The Frozen Throne in Chrome, incl. LAN play between browsers |
+| [cmr05-web](https://github.com/Chuck3CZ/cmr05-web) | Colin McRae Rally 2005, also on phones with touch controls |
+| [nfsu2-web](https://github.com/Chuck3CZ/nfsu2-web) | Need for Speed: Underground 2 in Chrome and Firefox |
+| [bulanci-web](https://github.com/Chuck3CZ/bulanci-web) | Bulánci (Combat Pillows) – Czech classic |
+| [shatterPD](https://github.com/Chuck3CZ/shatterPD) | Shattered Pixel Dungeon for the web (Docker) |
+
+### 🏠 Home Assistant & smart home
+| Project | |
+|---|---|
+| [deckssistant](https://github.com/Chuck3CZ/deckssistant) | Home Assistant widget for the Braiins Deck (Rust/WASM) |
+| [braiins-deck-flightradar](https://github.com/Chuck3CZ/braiins-deck-flightradar) | Live ADS-B radar image for the Braiins Deck |
+| [goodwe-device-card](https://github.com/Chuck3CZ/goodwe-device-card) | Lovelace card for GoodWe hybrid inverters |
+| [python-qnap](https://github.com/Chuck3CZ/python-qnap) | QNAP API library for Home Assistant |
+| [WS-LCD5-MeteoPlaneRadar](https://github.com/Chuck3CZ/WS-LCD5-MeteoPlaneRadar) | Weather + plane radar on Waveshare ESP32-S3 5" display |
+| [WS-Knob-MeteoPlaneRadar](https://github.com/Chuck3CZ/WS-Knob-MeteoPlaneRadar) | Same on the round Waveshare ESP32-S3 Knob 1.8" |
+
+### 🔧 Reverse engineering & local control
+| Project | |
+|---|---|
+| [flashforge-creator3-local-cloud](https://github.com/Chuck3CZ/flashforge-creator3-local-cloud) | Local cloud, dashboard and camera for FlashForge Creator 3 |
+| [ToocaaLaser](https://github.com/Chuck3CZ/ToocaaLaser) | Open web app for the TOOCAA NOVA laser – USB/Wi-Fi, no cloud ([▶ try it](https://chuck3cz.github.io/ToocaaLaser/)) |
+| [Volvo P1 CAN bus](https://github.com/Chuck3CZ/Volvo-P1-V50-S40-C30-C70-CAN-bus) | CAN bus reference + DBC files for Volvo V50/S40/C30/C70 |
+| [flipper-claude-buddy](https://github.com/Chuck3CZ/flipper-claude-buddy) | Flipper Zero as a Claude Code companion – Windows support fork |
+| [Xbox-cli](https://github.com/Chuck3CZ/Xbox-cli) | Build, release and operate Xbox games from the terminal (fork) |
+
+### 🍎 Apps, Bitcoin & web
+| Project | |
+|---|---|
+| [shared-calendar](https://github.com/Chuck3CZ/shared-calendar) | Shared family calendar – iOS SwiftUI + Express/SQLite |
+| [ADClock](https://github.com/Chuck3CZ/ADClock) | Modernized macOS alarm clock (Liquid Glass, Tahoe) |
+| [Bitcoin-Block-Clock](https://github.com/Chuck3CZ/Bitcoin-Block-Clock) | Bitcoin block clock macOS screensaver, native arm64 |
+| [ESP8266 BTC Ticker](https://github.com/Chuck3CZ/ESP8266-Bitcoin-OLED-Ticker) · [Matrix BTC Ticker](https://github.com/Chuck3CZ/Bitcoin_martix_scroller) | Tiny Bitcoin price tickers |
+| [cez-autocad-validator](https://github.com/Chuck3CZ/cez-autocad-validator) | AutoLISP validator for AutoCAD drawings (ČEZ_ST_0093) |
+| [Produkovany.cz](https://github.com/Chuck3CZ/Produkovany.cz) · [martin.gabrhelovi.cz](https://github.com/Chuck3CZ/martin.gabrhelovi.cz) | WordPress theme and personal web |
+
+### 🇨🇿 Translations & contributions
+✅ [Phoenix](https://github.com/ACINQ/phoenix) LN wallet · ✅ [Mempool.space](https://mempool.space/cs) · ✅ [Damus](https://github.com/damus-io/damus) 💜 · ✅ [Project Zomboid](https://github.com/Chuck3CZ/ProjectZomboidTranslations) · ✅ [LocationSimulator](https://github.com/Chuck3CZ/LocationSimulator-Localization) · 👨‍💻 [@21B.cz](https://github.com/Chuck3CZ/21B.cz) · 👨‍💻 [@LNBitcoin.cz](https://github.com/3CZPlay/LNBitcoin.cz)
+
+
 
 
   <table align="right"> 
@@ -58,7 +76,7 @@ Web <a href="https://martin.gabrhelovi.cz" target="blank"> martin.gabrhelovi.cz<
 
 <br>
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://isocpp.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/> </a> <a href="https://webassembly.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wasm/wasm-original.svg" alt="wasm" width="40" height="40"/> </a> <a href="https://www.home-assistant.io" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/homeassistant/homeassistant-original.svg" alt="homeassistant" width="40" height="40"/> </a> </p>
 <br>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chuck3cz&label=Profile%20views&color=0e75b6&style=flat" alt="chuck3cz" /> </p>
 <br>
